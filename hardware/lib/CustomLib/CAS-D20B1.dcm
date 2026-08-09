@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP CAS-D20B1
+D SWITCH SLIDE SPDTX2 100MA 6V
+K
+F https://www.digikey.com/en/products/detail/nidec-components/CAS-D20B1/6821967?msockid=3bdc366bbe0663d83c1223c0bf3662a6
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP CRCW06031K00FKEI
+D Thick Film Resistors - SMD D11/CRCW0603 100 1K0 1% ET2 E3
+K
+F http://www.vishay.com/docs/20035/dcrcwe3.pdf
+$ENDCMP
+#
+#End Doc Library
